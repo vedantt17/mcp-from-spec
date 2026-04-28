@@ -1,0 +1,9 @@
+{
+  "name": "mcp-from-spec",
+  "version": "0.1.0",
+  "description": "Run a Claude-curated MCP server from an MCP Curator id",
+  "bin": { "mcp-from-spec": "bin/cli.js" },
+  "engines": { "node": ">=18" },
+  "files": ["bin"],
+  "license": "MIT"
+}
